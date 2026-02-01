@@ -18,3 +18,8 @@ def test_fetch_expense_summary_invaid_range():
     expenses = db_helper.fetch_expense_summary("2099-01-02", "2099-12-31")
 
     assert len(expenses) == 0
+
+def test_fetch_expense_summary_invaid_range():
+    expenses = db_helper.fetch_expense_summary("2099-02-02", "2099-12-31")
+
+    assert len(expenses) == 0
